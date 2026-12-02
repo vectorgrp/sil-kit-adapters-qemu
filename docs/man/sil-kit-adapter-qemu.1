@@ -8,7 +8,7 @@ sil-kit-adapter-qemu \- Manual page for SIL Kit Adapter QEMU
 [\fI\,--name <participant name{SilKitAdapterQemu}>\/\fR]
 [\fI\,--configuration <path to .silkit.yaml or .json configuration file>\/\fR]
 [\fI\,--registry-uri silkit://<host{localhost}>:<port{8501}>\/\fR]
-[\fI\,--log <Trace|Debug|Warn|{Info}|Error|Critical|off>\/\fR]
+[\fI\,--log <Trace|Debug|Warn|{Info}|Error|Critical|Off>\/\fR]
 [\fI\,--socket-to-ethernet <host>:<port>,network=<network's name>[:<controller's name>]\/\fR]
 [\fI\,--unix-socket-to-ethernet <path to socket identifier>,network=<network's name>[:<controller's name>]\/\fR]
 [\fI\,--socket-to-chardev <host>:<port>,[<namespace>::]<toAdapter topic name>[~<subscriber's name>][[,<label key>:<optional label value>|,<label key>=<mandatory label value>]], [<namespace>::]<fromAdapter topic name>[~<publisher's name>][[,<label key>:<optional label value>|,<label key>=<mandatory label value>]] \/\fR]
@@ -27,7 +27,7 @@ Path to the .silkit.yaml or .json configuration file.
 .IP "--registry-uri silkit://<host>:<port>"
 The silkit:// URI the adapter should connect to. Defaults to 'silkit://localhost:8501'.
 .IP "--log <level>"
-Log to stdout with level 'Trace', 'Debug', 'Warn', 'Info', 'Error', 'Critical', or 'off'. Defaults to 'Info'.
+Log to stdout with level 'Trace', 'Debug', 'Warn', 'Info', 'Error', 'Critical', or 'Off'. Defaults to 'Info'.
 .IP "--socket-to-ethernet <host>:<port>,network=<network's name>[:<controller's name>]"
 Connect a TCP socket to a SIL Kit Ethernet network and optional controller.
 .IP "--unix-socket-to-ethernet <path to socket identifier>,network=<network's name>[:<controller's name>]"

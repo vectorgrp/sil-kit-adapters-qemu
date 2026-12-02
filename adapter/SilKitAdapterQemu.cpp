@@ -45,7 +45,7 @@ void print_help(bool userRequested = false)
               << " silkit://<host{localhost}>:<port{8501}>]\n"
                  "  ["
               << logLevelArg
-              << " <Trace|Debug|Warn|{Info}|Error|Critical|off>]\n"
+              << " <Trace|Debug|Warn|{Info}|Error|Critical|Off>]\n"
                  " [["
               << ethArg
               << " <host>:<port>,network=<network's name>[:<controller's name>]]]\n"
@@ -54,10 +54,10 @@ void print_help(bool userRequested = false)
               << " <path to socket identifier>,network=<network's name>[:<controller's name>]]]\n"
                  " [["
               << chardevArg << "\n"
-              << help::SocketAdapterArgumentHelp("<host>:<port>", "    ") << " ]]\n"
+              << help::SocketAdapterArgumentHelp("<host>:<port>", "    ") << "\n ]]\n"
               << " [[" << unixChardevArg << "\n"
               << help::SocketAdapterArgumentHelp("<path to socket identifier>", "    ")
-              << " ]]\n"
+              << "\n ]]\n"
                  "\n"
                  "There needs to be at least one "
               << chardevArg << " or " << unixChardevArg << " or " << ethArg << " or " << unixEthArg

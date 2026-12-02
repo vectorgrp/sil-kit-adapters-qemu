@@ -126,22 +126,22 @@ The application takes the following command line arguments (defaults in curly br
      [[--unix-socket-to-ethernet <path to socket identifier>,network=<network's name>[:<controller's name>]]]
      [[--socket-to-chardev
          <host>:<port>,
-        [<namespace>::]<toChardev topic name>[~<subscriber's name>]
+        [<namespace>::]<toAdapter topic name>[~<subscriber's name>]
            [[,<label key>:<optional label value>
             |,<label key>=<mandatory label value>
            ]],
-        [<namespace>::]<fromChardev topic name>[~<publisher's name>]
+        [<namespace>::]<fromAdapter topic name>[~<publisher's name>]
            [[,<label key>:<optional label value>
             |,<label key>=<mandatory label value>
            ]]
      ]]
      [[--unix-socket-to-chardev
          <path to socket identifier>,
-        [<namespace>::]<toChardev topic name>[~<subscriber's name>]
+        [<namespace>::]<toAdapter topic name>[~<subscriber's name>]
            [[,<label key>:<optional label value>
             |,<label key>=<mandatory label value>
            ]],
-        [<namespace>::]<fromChardev topic name>[~<publisher's name>]
+        [<namespace>::]<fromAdapter topic name>[~<publisher's name>]
            [[,<label key>:<optional label value>
             |,<label key>=<mandatory label value>
            ]]
