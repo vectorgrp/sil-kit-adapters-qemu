@@ -121,6 +121,9 @@ int main(int argc, char** argv)
 
         foreachArgDo(argc, argv, chardevArg, [&](char* arg) -> void {
             ++numberOfRequestedAdaptations;
+            // no local port: QEMU socket servers accept one client only
+            const std::string endpoint = std::string(arg).substr(0, std::string(arg).find(','));
+            throwInvalidCliIf(endpoint.find('@') != std::string::npos);
             chardevSocketTransmitters.emplace_back(SocketToBytesPubSubAdapter::parseArgument(
                 arg, alreadyProvidedSockets, participantName, ioContext, participant.get(), logger, false));
         });

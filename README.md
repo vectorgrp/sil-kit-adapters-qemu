@@ -149,7 +149,7 @@ The application takes the following command line arguments (defaults in curly br
      [--version]
      [--help]
 
-There needs to be at least one ``--socket-to-chardev`` or ``--unix-socket-to-chardev`` or ``--socket-to-ethernet`` or ``--unix-socket-to-ethernet`` argument. Each socket must be unique.
+There needs to be at least one ``--socket-to-chardev`` or ``--unix-socket-to-chardev`` or ``--socket-to-ethernet`` or ``--unix-socket-to-ethernet`` argument. Each socket must be unique. A local port (``@<local port>``) is rejected, as QEMU's socket servers accept one client only. For other servers that tell their clients apart by source port, use the [SIL Kit Adapter Byte Stream Socket](https://github.com/vectorgrp/sil-kit-adapters-byte-stream-socket) and its ``@<local port>`` option.
 
 SIL Kit-specific CLI arguments will be overwritten by the config file passed by ``--configuration``.
 
